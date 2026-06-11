@@ -20,6 +20,7 @@ class Question3
         Write("Please enter second number: ");
         int secondNumber = Convert.ToInt32(ReadLine());
 
+        //* Give default value to third number (for int will be 0)
         int thirdNumber = default;
         Write($"The value of third number before change is {thirdNumber}\n\n");
 

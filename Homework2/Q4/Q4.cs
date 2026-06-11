@@ -19,10 +19,12 @@ class Question4
 
     public static void Q4()
     {
+        //* Set array size by user
         Write("Please enter size of array: ");
         int arraySize = Convert.ToInt32(ReadLine());
         int[]? array = new int[arraySize];
 
+        //* Give value to every index in array
         for (int index = 0; index < arraySize; index++)
         {
             Write($"Enter for {index + 1}th slot: ");
@@ -32,6 +34,7 @@ class Question4
         int maxNumberInArray = 0;
         double average;
 
+        //* Calculate average and get maximum value in array
         ArrayAnalyzer arrayAnalyzer = new();
         arrayAnalyzer.AnalyzeArray(ref maxNumberInArray, out average, array);
 
